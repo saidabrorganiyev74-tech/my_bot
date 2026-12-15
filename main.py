@@ -27,12 +27,6 @@ async def get_text(messege:Message):...
 @dp.message(F.photo)
 async def get_photo(message: Message):
     await message.answer_photo(IMAGE, caption="Zo'rrr")
-    # if messege.text == "Salom":
-    #     await  messege.reply("SALOM, QALANDAYSIZ")
-    # elif messege.text.lower()== "hi":
-    #     await messege.reply("HI🖐️")
-    # elif messege.text == "axmoq":
-    #  await messege.reply(f"sen axmoqsan{messege.from_user.first_name}👊🫷")
 
 async def main():
     bot = Bot(token=TOKEN)
