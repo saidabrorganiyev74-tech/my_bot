@@ -1,0 +1,11 @@
+.venv
+.env
+.idea
+__pycache_
+└── requirements.txt
+
+
+__pycache__/
+*.pyc
+.venv/
+venv/
